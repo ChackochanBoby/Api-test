@@ -1,0 +1,4 @@
+# remove obj from tracking
+obj/
+bin/
+*.user
